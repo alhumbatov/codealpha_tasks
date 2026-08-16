@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kessel Coffee Co. — Slow brewing goods</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/index.html">Kessel Coffee Co.<small>Slow brewing goods</small></a>
+      <nav class="nav">
+        <a href="/index.html">Catalog</a>
+        <a href="/cart.html" class="cart-link">Cart <span class="cart-count" id="cart-count">0</span></a>
+        <span id="account-slot"><a href="/login.html">Sign in</a></span>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <p class="hero-eyebrow">No. 001 — Established for the unhurried</p>
+      <h1>Brew what you love, slower.</h1>
+      <p>Kettles, drippers, and single-origin beans, chosen for people who'd rather wait four minutes for a good cup than thirty seconds for an average one.</p>
+      <a href="#catalog" class="btn btn-primary">Shop the catalog</a>
+    </div>
+    <div class="beans-row" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </section>
+
+  <main class="container section" id="catalog">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">The catalog</span>
+        <h2>Everything on the counter</h2>
+      </div>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="pill active" data-category="All" type="button">All</button>
+    </div>
+    <div style="display:flex; margin: -20px 0 24px;">
+      <div class="search-box" style="margin-left:auto;">
+        <input type="search" id="search-input" placeholder="Search products…" aria-label="Search products" />
+      </div>
+    </div>
+
+    <div id="product-grid">
+      <p class="loading-state">Loading the shelf…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Kessel Coffee Co. — brewed in the browser.</span>
+      <span>Demo store · No real orders ship.</span>
+    </div>
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

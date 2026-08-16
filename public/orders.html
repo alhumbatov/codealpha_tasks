@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orders — Kessel Coffee Co.</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/index.html">Kessel Coffee Co.<small>Slow brewing goods</small></a>
+      <nav class="nav">
+        <a href="/index.html">Catalog</a>
+        <a href="/cart.html" class="cart-link">Cart <span class="cart-count" id="cart-count">0</span></a>
+        <span id="account-slot"><a href="/login.html">Sign in</a></span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div id="orders-root">
+      <p class="loading-state">Looking up your orders…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Kessel Coffee Co. — brewed in the browser.</span>
+      <span>Demo store · No real orders ship.</span>
+    </div>
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/orders.js"></script>
+</body>
+</html>
